@@ -1,4 +1,4 @@
-package de.alexf99.wiki.Controller;
+package de.alexf99.wiki.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -6,10 +6,12 @@ import org.springframework.web.servlet.ModelAndView;
 
 @RestController
 public class MainController {
+
     @RequestMapping("/")
     public ModelAndView index(){
         ModelAndView modelAndView = new ModelAndView();
-        modelAndView.addObject("index.html");
+        modelAndView.setViewName("index.html");
+
         return modelAndView;
     }
 }
